@@ -1,0 +1,7 @@
+# Raw CSVs & local SQLite database (reproducible via python3 download_data.py)
+data/*.csv
+data/*.db
+outputs/rfm_base.csv
+__pycache__/
+*.pyc
+.DS_Store
