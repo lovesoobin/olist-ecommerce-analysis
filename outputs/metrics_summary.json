@@ -1,0 +1,143 @@
+{
+  "total_delivered_orders": 96478,
+  "total_unique_buyers": 93358,
+  "total_delivered_gmv_brl": 15424463.65,
+  "overall_aov_brl": 159.88,
+  "repeat_buyers_cnt": 2801,
+  "repeat_rate_pct": 3.0,
+  "single_purchase_user_pct": 97.0,
+  "total_categories": 74,
+  "top80_gmv_category_cnt": 18,
+  "top80_category_share_pct": 24.3,
+  "top5_categories": [
+    {
+      "category_en": "health_beauty",
+      "category_gmv": 1412271.15,
+      "gmv_share_pct": 9.16
+    },
+    {
+      "category_en": "watches_gifts",
+      "category_gmv": 1264333.12,
+      "gmv_share_pct": 8.2
+    },
+    {
+      "category_en": "bed_bath_table",
+      "category_gmv": 1225209.26,
+      "gmv_share_pct": 7.94
+    },
+    {
+      "category_en": "sports_leisure",
+      "category_gmv": 1119923.63,
+      "gmv_share_pct": 7.26
+    },
+    {
+      "category_en": "computers_accessories",
+      "category_gmv": 1032723.77,
+      "gmv_share_pct": 6.7
+    }
+  ],
+  "rfm_segments": [
+    {
+      "segment": "复购核心价值客(F>=2)",
+      "user_cnt": 2801,
+      "avg_recency": 219.8093538022135,
+      "avg_freq": 2.1138878971795787,
+      "avg_monetary": 308.8020778293467,
+      "total_gmv": 864954.62,
+      "user_share_pct": 3.0,
+      "gmv_share_pct": 5.61
+    },
+    {
+      "segment": "高客单潜力单次客",
+      "user_cnt": 27900,
+      "avg_recency": 173.54763440860216,
+      "avg_freq": 1.0,
+      "avg_monetary": 318.55341397849463,
+      "total_gmv": 8887640.25,
+      "user_share_pct": 29.88,
+      "gmv_share_pct": 57.62
+    },
+    {
+      "segment": "新近活跃单次客",
+      "user_cnt": 35682,
+      "avg_recency": 147.23916820806008,
+      "avg_freq": 1.0,
+      "avg_monetary": 69.06186648730453,
+      "total_gmv": 2464265.52,
+      "user_share_pct": 38.22,
+      "gmv_share_pct": 15.98
+    },
+    {
+      "segment": "沉睡流失单次客",
+      "user_cnt": 26975,
+      "avg_recency": 424.8044485634847,
+      "avg_freq": 1.0,
+      "avg_monetary": 118.91022279888784,
+      "total_gmv": 3207603.26,
+      "user_share_pct": 28.89,
+      "gmv_share_pct": 20.8
+    }
+  ],
+  "delivery_buckets": [
+    {
+      "delay_bucket": "1_提前7天以上送达",
+      "order_cnt": 70946,
+      "avg_lead_days": 10.2,
+      "avg_review_score": 4.32,
+      "bad_review_rate_pct": 8.97
+    },
+    {
+      "delay_bucket": "2_按时或提前0-7天送达",
+      "order_cnt": 17223,
+      "avg_lead_days": 13.6,
+      "avg_review_score": 4.2,
+      "bad_review_rate_pct": 10.24
+    },
+    {
+      "delay_bucket": "3_轻微延误(1-3天)",
+      "order_cnt": 2634,
+      "avg_lead_days": 21.1,
+      "avg_review_score": 3.76,
+      "bad_review_rate_pct": 19.21
+    },
+    {
+      "delay_bucket": "4_中度延误(4-7天)",
+      "order_cnt": 1773,
+      "avg_lead_days": 26.7,
+      "avg_review_score": 2.32,
+      "bad_review_rate_pct": 61.31
+    },
+    {
+      "delay_bucket": "5_严重延误(>7天)",
+      "order_cnt": 3248,
+      "avg_lead_days": 42.3,
+      "avg_review_score": 1.73,
+      "bad_review_rate_pct": 78.48
+    }
+  ],
+  "logit_regression": {
+    "n_obs": 95824,
+    "delayed_order_share_pct": 7.99,
+    "ontime_bad_review_pct": 9.22,
+    "delayed_bad_review_pct": 54.07,
+    "severe_gt7d_bad_review_pct": 78.44,
+    "adj_odds_ratio_delayed": 12.25,
+    "adj_or_95ci": [
+      11.64,
+      12.9
+    ],
+    "adj_odds_ratio_per_delay_day": 1.265,
+    "z_stat_delayed": 95.94,
+    "p_value_delayed": 0.0,
+    "pseudo_r2_m1": 0.1375
+  },
+  "ab_test_design": {
+    "baseline_repeat_rate_pct": 3.0,
+    "target_repeat_rate_pct": 4.5,
+    "mde_abs_pct": 1.5,
+    "alpha": 0.05,
+    "power": 0.8,
+    "n_per_group": 2518,
+    "total_sample_needed": 5036
+  }
+}
